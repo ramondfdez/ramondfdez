@@ -1,14 +1,17 @@
-<h2 align="center">👋 Hello! I'm Ramón.</h2>
+<h2 align="center">👋 Hi, I’m Ramón — DevOps Engineer @ Vodafone</h2>
 <p align="center">
   <a href="https://ramondfdez.github.io/">Website</a> •
-  <a href="https://www.linkedin.com/in/ramond-fdez/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/ramond-fdez/">LinkedIn</a> •
+  <a href="https://twitter.com/ramondfdez">Twitter</a>
 </p>
 
+---
 
-- 🔭 I’m currently working at [Vodafone](https://www.vodafone.com) as DevOps Engineer
-- 🌱 I’m currently learning more on Kubernetes, Cloud and CI/CD best practices
-- 💬 Ask me about **Anything**
-- 📫 How to reach me: [@ramondfdez](https://twitter.com/ramondfdez) on Twitter
-- ⚡ Fun fact: Big Fan of the GitHub
+- 🔭 Working at **Vodafone** as DevOps Engineer  
+- 🌱 I’m learning Kubernetes, Cloud infra & CI/CD best practices  
+- 💬 Ask me about DevOps, Cloud, networking & sysadmin stuff  
+- ⚡ Fun fact: GitHub is my happy place
 
--------
+---
+
+[![ramondfdez’s GitHub stats](https://github-readme-stats.vercel.app/api?username=ramondfdez&show_icons=true&theme=default)](https://github.com/ramondfdez)
