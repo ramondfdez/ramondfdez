@@ -52,13 +52,15 @@ My background combines hands-on engineering with technical leadership:
 ## 📊 GitHub activity
 
 <div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramondfdez&theme=tokyonight" alt="Ramón's GitHub profile summary" />
+  <img width="100%" src="./profile-3d-contrib/profile-blue.svg" alt="3D contribution graph" />
 </div>
 
 <div align="center">
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ramondfdez&theme=tokyonight" alt="GitHub statistics" />
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramondfdez&theme=tokyonight" alt="Most used languages" />
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ramondfdez&theme=tokyonight&utcOffset=1" alt="Productive time" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ramondfdez&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=A5D6FF&area=true&area_color=1F6FEB&hide_border=true&title_color=58A6FF&custom_title=Contribution%20activity" alt="Contribution activity graph" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ramondfdez&background=0D1117&border=30363D&stroke=30363D&ring=1F6FEB&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
 ---
