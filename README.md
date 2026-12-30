@@ -1,51 +1,69 @@
 <div align="center">
-  <h2>👋 Hi, I’m Ramón</h2>
-  <p>DevOps Engineer @ Vodafone • Passionate about Kubernetes, Cloud & CI/CD</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1565C0,100:42A5F5&height=180&section=header&text=Ramón%20Díaz%20Fernández&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Ramón Díaz Fernández" />
+  <h2>👋 Cloud & DevOps Team Lead</h2>
+  <p>☁️ Building reliable platforms · ⚙️ Automating delivery · 🤝 Growing engineering teams</p>
+  <p>
+    <a href="https://ramondfdez.github.io/"><img src="https://img.shields.io/badge/🌐%20Website-1565C0?style=for-the-badge" alt="Website" /></a>
+    <a href="https://www.linkedin.com/in/ramond-fdez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://github.com/ramondfdez"><img src="https://img.shields.io/github/followers/ramondfdez?style=for-the-badge&label=Followers&color=24292F" alt="GitHub followers" /></a>
+  </p>
 </div>
 
 ---
 
-## 🧰 About Me
+## 🧑‍💻 About me
 
-- 🔭 Currently working at **Vodafone** as a DevOps Engineer  
-- 🌱 Continuously expanding knowledge in **Kubernetes**, **Cloud architectures**, **CI/CD best practices**, and automating infrastructure  
-- 🤝 Always happy to collaborate on open-source projects, discuss system reliability, or bounce ideas about DevOps culture  
-- ⚡ Fun fact: I’m a big fan of GitHub itself — love digging into new tools, workflows, and repo hygiene
+🎓 I’m a **Telecommunication Technologies Engineer** with **7+ years of experience** across software development, cloud infrastructure and DevOps.
 
----
+🚀 Today, I lead a team of **Cloud Engineers and DevOps professionals at Vodafone**, helping teams adopt cloud-native practices, improve delivery pipelines and build more reliable services.
 
-## 🔧 Tech Stack
+My background combines hands-on engineering with technical leadership:
 
-| Domain | Tools / Technologies |
-|---|---|
-| **Cloud / Orchestration** | Kubernetes · AWS / Azure / GCP (whichever you use) · Docker · Helm |
-| **CI/CD / Automation** | GitHub Actions · Jenkins · GitLab CI · Terraform / Ansible / Infrastructure as Code |
-| **Monitoring & Reliability** | Prometheus · Grafana · Logs / Tracing · Alerting / SLIs / SLOs |
-| **Networking / Telecom** | LTE · VoIP · Wireless · Proxies · VPN · Routing & Switching |
+- ☸️ Designing and operating containerized platforms with **Kubernetes**, **Docker** and **AWS**
+- 🔁 Building delivery automation with **CI/CD**, **GitHub Actions**, **Jenkins** and **GitLab**
+- 🏗️ Promoting Infrastructure as Code, observability and pragmatic DevOps culture
+- 📡 Connecting software engineering with a strong foundation in **networking**, **LTE**, **VoIP** and wireless technologies
 
----
+## 🛠️ Technology focus
 
-## 🏆 Selected Projects
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,githubactions,jenkins,gitlab,linux,python,go,java,bash&perline=6" alt="Technology stack" />
+</p>
 
-<p>
-  <a href="https://ramondfdez.github.io/">Website</a>
+<table align="center">
+  <tr>
+    <td align="center"><strong>☁️ Cloud & containers</strong><br />AWS · Kubernetes · Docker</td>
+    <td align="center"><strong>🔁 Automation & delivery</strong><br />CI/CD · GitHub Actions · Jenkins · GitLab</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>💻 Engineering</strong><br />Go · Python · Bash · Java · PL/SQL</td>
+    <td align="center"><strong>📡 Infrastructure & networking</strong><br />Linux · LTE · VoIP · Wireshark</td>
+  </tr>
+</table>
+
+## 🎯 What I care about
+
+- 🚀 Making software delivery faster, safer and more repeatable
+- ☁️ Designing cloud platforms that are scalable and maintainable
+- 🛠️ Automating repetitive work and improving developer experience
+- 📈 Building reliable systems through observability and continuous improvement
+- 🤝 Sharing knowledge and helping teams grow
+
+## 📊 GitHub activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ramondfdez&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Ramón's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramondfdez&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</div>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ramondfdez&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 ---
 
-## 📊 GitHub Stats
-
-<!-- You can add a dynamic card for your GitHub stats here, for example: -->
-
-[![ramondfdez’s GitHub stats](https://github-readme-stats.vercel.app/api?username=ramondfdez&show_icons=true&theme=default)](https://github.com/ramondfdez)
-
----
-
-## 📫 How to Reach Me
-
-- Twitter: [@ramondfdez](https://twitter.com/ramondfdez)  
-- LinkedIn: [ramond-fdez](https://www.linkedin.com/in/ramond-fdez/)  
-
----
-
-Thanks for dropping by! 🚀  
+<div align="center">
+  <h3>🤝 Let's connect!</h3>
+  <p>If you’re interested in <strong>Cloud, DevOps, platform engineering or technology leadership</strong>, feel free to reach out.</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:42A5F5,100:1565C0&height=100&section=footer" alt="" />
+</div>
