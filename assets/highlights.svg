@@ -13,7 +13,9 @@
   .t { fill: #F0F6FC; font-weight: 700; }
   .v { fill: #58A6FF; font-weight: 700; }
   .s { fill: #8B949E; }
-  .chip { fill: #79C0FF; font-weight: 600; }
+  .chip { fill: #C9D1D9; font-weight: 500; }
+  .ico { fill: #C9D1D9; }
+  .lbl { fill: #8B949E; }
   .c { animation: in .6s ease-out backwards; }
   @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 </style>

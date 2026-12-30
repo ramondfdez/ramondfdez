@@ -23,11 +23,7 @@ I’m a **Telecommunication Technologies Engineer** with **7+ years of experienc
 ## 🛠️ Technology focus
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,github,githubactions,jenkins,linux,python,go,java,bash&perline=6&theme=dark" alt="AWS, Kubernetes, Docker, Terraform, GitHub, GitHub Actions, Jenkins, Linux, Python, Go, Java, Bash" />
-</div>
-
-<div align="center">
-  <img width="100%" src="./assets/tech-focus.svg" alt="Cloud & containers, automation & delivery, engineering, infrastructure & networking" />
+  <img width="100%" src="./assets/tech-focus.svg" alt="Core stack: AWS, Kubernetes, Docker, Terraform, GitHub, GitHub Actions, Jenkins, Linux, Python, Go, Java, Bash — grouped by cloud & containers, automation & delivery, engineering, infrastructure & networking" />
 </div>
 
 ## 🎯 What I care about
