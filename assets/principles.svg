@@ -14,7 +14,7 @@
   .v { fill: #58A6FF; font-weight: 700; }
   .s { fill: #8B949E; }
   .chip { fill: #79C0FF; font-weight: 600; }
-  .c { opacity: 0; animation: in .6s ease-out forwards; }
+  .c { animation: in .6s ease-out backwards; }
   @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
 </style>
 <g class="c" style="animation-delay:0.00s">
