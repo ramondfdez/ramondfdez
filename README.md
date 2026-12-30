@@ -1,53 +1,63 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1565C0,100:42A5F5&height=180&section=header&text=Ramón%20Díaz%20Fernández&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Ramón Díaz Fernández" />
-  <h2>👋 Cloud & DevOps Team Lead</h2>
-  <p>☁️ Building reliable platforms · ⚙️ Automating delivery · 🤝 Growing engineering teams</p>
-  <p>
-    <a href="https://ramondfdez.github.io/"><img src="https://img.shields.io/badge/🌐%20Website-1565C0?style=for-the-badge" alt="Website" /></a>
-    <a href="https://www.linkedin.com/in/ramond-fdez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://github.com/ramondfdez"><img src="https://img.shields.io/github/followers/ramondfdez?style=for-the-badge&label=Followers&color=24292F" alt="GitHub followers" /></a>
-  </p>
-</div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D419D,50:1F6FEB,100:58A6FF&height=200&section=header&text=Ram%C3%B3n%20D%C3%ADaz%20Fern%C3%A1ndez&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Cloud%20%26%20DevOps%20Team%20Lead%20%C2%B7%20Vodafone&descSize=18&descAlignY=58&animation=fadeIn" alt="Ramón Díaz Fernández · Cloud & DevOps Team Lead" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+reliable+cloud+platforms;Automating+software+delivery;Growing+high-performing+engineering+teams" alt="Building reliable cloud platforms · Automating software delivery · Growing high-performing engineering teams" />
+
+<p>
+  <a href="https://ramondfdez.github.io/"><img src="https://img.shields.io/badge/Website-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/ramond-fdez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/ramondfdez?tab=followers"><img src="https://img.shields.io/github/followers/ramondfdez?style=for-the-badge&logo=github&label=Followers&color=1F6FEB&labelColor=0D1117" alt="GitHub followers" /></a>
+</p>
+
+</div>
 
 ## 🧑‍💻 About me
 
-🎓 I’m a **Telecommunication Technologies Engineer** with **7+ years of experience** across software development, cloud infrastructure and DevOps.
+I’m a **Telecommunication Technologies Engineer** with **7+ years of experience** across software development, cloud infrastructure and DevOps. Today I lead a team of **Cloud Engineers and DevOps professionals at Vodafone**, helping teams adopt cloud-native practices, ship through reliable delivery pipelines and run services with confidence.
 
-🚀 Today, I lead a team of **Cloud Engineers and DevOps professionals at Vodafone**, helping teams adopt cloud-native practices, improve delivery pipelines and build more reliable services.
-
-My background combines hands-on engineering with technical leadership:
-
-- ☸️ Designing and operating containerized platforms with **Kubernetes**, **Docker** and **AWS**
-- 🔁 Building delivery automation with **CI/CD**, **GitHub**, **GitHub Actions** and **Jenkins**
-- 🏗️ Promoting Infrastructure as Code, observability and pragmatic DevOps culture
-- 📡 Connecting software engineering with a strong foundation in **networking**, **LTE**, **VoIP** and wireless technologies
+<table width="100%">
+  <tr>
+    <td align="center" width="25%">🏢<br /><strong>Team Lead</strong><br /><sub>Cloud & DevOps · Vodafone</sub></td>
+    <td align="center" width="25%">⏳<br /><strong>7+ years</strong><br /><sub>Software · Cloud · DevOps</sub></td>
+    <td align="center" width="25%">🎓<br /><strong>Telecom Engineer</strong><br /><sub>Univ. of Málaga · RWTH Aachen</sub></td>
+    <td align="center" width="25%">🌍<br /><strong>Málaga, Spain</strong><br /><sub>Español · English · Deutsch</sub></td>
+  </tr>
+</table>
 
 ## 🛠️ Technology focus
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,github,githubactions,jenkins,linux,python,go,java,bash&perline=6" alt="Technology stack" />
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,github,githubactions,jenkins,linux,python,go,java,bash&perline=6&theme=dark" alt="AWS, Kubernetes, Docker, Terraform, GitHub, GitHub Actions, Jenkins, Linux, Python, Go, Java, Bash" />
+</div>
 
-<table align="center" width="100%">
+<br />
+
+<table width="100%">
   <tr>
-    <td align="center"><strong>☁️ Cloud & containers</strong><br />AWS · Kubernetes · Docker</td>
-    <td align="center"><strong>🔁 Automation & delivery</strong><br />CI/CD · GitHub · GitHub Actions · Jenkins</td>
+    <td align="center" width="50%">☁️ <strong>Cloud & containers</strong><br /><sub>AWS · Kubernetes · Docker · Terraform</sub></td>
+    <td align="center" width="50%">🔁 <strong>Automation & delivery</strong><br /><sub>CI/CD · GitHub · GitHub Actions · Jenkins</sub></td>
   </tr>
   <tr>
-    <td align="center"><strong>💻 Engineering</strong><br />Go · Python · Bash · Java · PL/SQL</td>
-    <td align="center"><strong>📡 Infrastructure & networking</strong><br />Linux · LTE · VoIP · Wireshark</td>
+    <td align="center" width="50%">💻 <strong>Engineering</strong><br /><sub>Go · Python · Bash · Java · PL/SQL</sub></td>
+    <td align="center" width="50%">📡 <strong>Infrastructure & networking</strong><br /><sub>Linux · LTE · VoIP · Wireshark</sub></td>
   </tr>
 </table>
 
 ## 🎯 What I care about
 
-- 🚀 Making software delivery faster, safer and more repeatable
-- ☁️ Designing cloud platforms that are scalable and maintainable
-- 🛠️ Automating repetitive work and improving developer experience
-- 📈 Building reliable systems through observability and continuous improvement
-- 🤝 Sharing knowledge and helping teams grow
+<table width="100%">
+  <tr>
+    <td align="center" width="33%">🚀<br /><strong>Fast, safe delivery</strong><br /><sub>Repeatable pipelines that let teams ship with confidence</sub></td>
+    <td align="center" width="33%">🏗️<br /><strong>Scalable platforms</strong><br /><sub>Cloud-native foundations that are easy to run and evolve</sub></td>
+    <td align="center" width="33%">⚙️<br /><strong>Automation & DX</strong><br /><sub>Removing toil so engineers can focus on what matters</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">📈<br /><strong>Reliability</strong><br /><sub>Observability and continuous improvement by default</sub></td>
+    <td align="center" width="33%">🤝<br /><strong>Growing people</strong><br /><sub>Mentoring, sharing knowledge and building strong teams</sub></td>
+    <td align="center" width="33%">🧭<br /><strong>DevOps culture</strong><br /><sub>Pragmatic practices that bridge development and operations</sub></td>
+  </tr>
+</table>
 
 ## 📊 GitHub activity
 
@@ -63,10 +73,15 @@ My background combines hands-on engineering with technical leadership:
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ramondfdez&background=0D1117&border=30363D&stroke=30363D&ring=1F6FEB&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
----
+## 🤝 Let’s connect
 
 <div align="center">
-  <h3>🤝 Let's connect!</h3>
-  <p>If you’re interested in <strong>Cloud, DevOps, platform engineering or technology leadership</strong>, feel free to reach out.</p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:42A5F5,100:1565C0&height=100&section=footer" alt="" />
+
+Interested in **Cloud, DevOps, platform engineering or technology leadership**? I’m always happy to talk.
+
+<a href="https://www.linkedin.com/in/ramond-fdez/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://ramondfdez.github.io/"><img src="https://img.shields.io/badge/Visit%20my%20website-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my website" /></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:1F6FEB,100:0D419D&height=110&section=footer" alt="" />
+
 </div>
