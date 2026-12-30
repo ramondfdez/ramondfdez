@@ -52,13 +52,13 @@ My background combines hands-on engineering with technical leadership:
 ## 📊 GitHub activity
 
 <div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramondfdez&theme=tokyonight" alt="Ramón's GitHub profile summary" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramondfdez&theme=dracula" alt="Ramón's GitHub profile summary" />
 </div>
 
 <div align="center">
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ramondfdez&theme=tokyonight" alt="GitHub statistics" />
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramondfdez&theme=tokyonight" alt="Most used languages" />
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ramondfdez&theme=tokyonight&utcOffset=1" alt="Productive time" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ramondfdez&theme=dracula" alt="GitHub statistics" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramondfdez&theme=dracula" alt="Most used languages" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ramondfdez&theme=dracula&utcOffset=1" alt="Productive time" />
 </div>
 
 ---
