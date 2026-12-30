@@ -16,14 +16,9 @@
 
 I’m a **Telecommunication Technologies Engineer** with **7+ years of experience** across software development, cloud infrastructure and DevOps. Today I lead a team of **Cloud Engineers and DevOps professionals at Vodafone**, helping teams adopt cloud-native practices, ship through reliable delivery pipelines and run services with confidence.
 
-<table width="100%">
-  <tr>
-    <td align="center" width="25%">🏢<br /><strong>Team Lead</strong><br /><sub>Cloud & DevOps · Vodafone</sub></td>
-    <td align="center" width="25%">⏳<br /><strong>7+ years</strong><br /><sub>Software · Cloud · DevOps</sub></td>
-    <td align="center" width="25%">🎓<br /><strong>Telecom Engineer</strong><br /><sub>Univ. of Málaga · RWTH Aachen</sub></td>
-    <td align="center" width="25%">🌍<br /><strong>Málaga, Spain</strong><br /><sub>Español · English · Deutsch</sub></td>
-  </tr>
-</table>
+<div align="center">
+  <img width="100%" src="./assets/highlights.svg" alt="Team Lead at Vodafone · 7+ years · Telecom Engineer · Málaga, Spain" />
+</div>
 
 ## 🛠️ Technology focus
 
@@ -31,33 +26,15 @@ I’m a **Telecommunication Technologies Engineer** with **7+ years of experienc
   <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,github,githubactions,jenkins,linux,python,go,java,bash&perline=6&theme=dark" alt="AWS, Kubernetes, Docker, Terraform, GitHub, GitHub Actions, Jenkins, Linux, Python, Go, Java, Bash" />
 </div>
 
-<br />
-
-<table width="100%">
-  <tr>
-    <td align="center" width="50%">☁️ <strong>Cloud & containers</strong><br /><sub>AWS · Kubernetes · Docker · Terraform</sub></td>
-    <td align="center" width="50%">🔁 <strong>Automation & delivery</strong><br /><sub>CI/CD · GitHub · GitHub Actions · Jenkins</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">💻 <strong>Engineering</strong><br /><sub>Go · Python · Bash · Java · PL/SQL</sub></td>
-    <td align="center" width="50%">📡 <strong>Infrastructure & networking</strong><br /><sub>Linux · LTE · VoIP · Wireshark</sub></td>
-  </tr>
-</table>
+<div align="center">
+  <img width="100%" src="./assets/tech-focus.svg" alt="Cloud & containers, automation & delivery, engineering, infrastructure & networking" />
+</div>
 
 ## 🎯 What I care about
 
-<table width="100%">
-  <tr>
-    <td align="center" width="33%">🚀<br /><strong>Fast, safe delivery</strong><br /><sub>Repeatable pipelines that let teams ship with confidence</sub></td>
-    <td align="center" width="33%">🏗️<br /><strong>Scalable platforms</strong><br /><sub>Cloud-native foundations that are easy to run and evolve</sub></td>
-    <td align="center" width="33%">⚙️<br /><strong>Automation & DX</strong><br /><sub>Removing toil so engineers can focus on what matters</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">📈<br /><strong>Reliability</strong><br /><sub>Observability and continuous improvement by default</sub></td>
-    <td align="center" width="33%">🤝<br /><strong>Growing people</strong><br /><sub>Mentoring, sharing knowledge and building strong teams</sub></td>
-    <td align="center" width="33%">🧭<br /><strong>DevOps culture</strong><br /><sub>Pragmatic practices that bridge development and operations</sub></td>
-  </tr>
-</table>
+<div align="center">
+  <img width="100%" src="./assets/principles.svg" alt="Fast, safe delivery · Scalable platforms · Automation & DX · Reliability · Growing people · DevOps culture" />
+</div>
 
 ## 📊 GitHub activity
 

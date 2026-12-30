@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" role="img" aria-label="Highlights">
+<title>Highlights</title>
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0D419D"/><stop offset="0.5" stop-color="#1F6FEB"/><stop offset="1" stop-color="#58A6FF"/>
+  </linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#161B22"/><stop offset="1" stop-color="#0D1117"/>
+  </linearGradient>
+</defs>
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif; }
+  .t { fill: #F0F6FC; font-weight: 700; }
+  .v { fill: #58A6FF; font-weight: 700; }
+  .s { fill: #8B949E; }
+  .chip { fill: #79C0FF; font-weight: 600; }
+  .c { opacity: 0; animation: in .6s ease-out forwards; }
+  @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+</style>
+<g class="c" style="animation-delay:0.00s">
+  <rect x="0.5" y="0.5" width="207.0" height="149" rx="12" fill="url(#card)" stroke="#30363D"/>
+  <rect x="12.0" y="0" width="184.0" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="104.0" y="44" text-anchor="middle" font-size="26">🏢</text>
+  <text x="104.0" y="82" text-anchor="middle" font-size="18" class="t">Team Lead</text>
+  <text x="104.0" y="108" text-anchor="middle" font-size="13" class="s">Cloud &amp; DevOps</text>
+  <text x="104.0" y="126" text-anchor="middle" font-size="13" class="s">Vodafone</text>
+</g>
+<g class="c" style="animation-delay:0.12s">
+  <rect x="224.5" y="0.5" width="207.0" height="149" rx="12" fill="url(#card)" stroke="#30363D"/>
+  <rect x="236.0" y="0" width="184.0" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="328.0" y="44" text-anchor="middle" font-size="26">⏳</text>
+  <text x="328.0" y="82" text-anchor="middle" font-size="18" class="t">7+ years</text>
+  <text x="328.0" y="108" text-anchor="middle" font-size="13" class="s">Software · Cloud</text>
+  <text x="328.0" y="126" text-anchor="middle" font-size="13" class="s">DevOps</text>
+</g>
+<g class="c" style="animation-delay:0.24s">
+  <rect x="448.5" y="0.5" width="207.0" height="149" rx="12" fill="url(#card)" stroke="#30363D"/>
+  <rect x="460.0" y="0" width="184.0" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="552.0" y="44" text-anchor="middle" font-size="26">🎓</text>
+  <text x="552.0" y="82" text-anchor="middle" font-size="18" class="t">Telecom Engineer</text>
+  <text x="552.0" y="108" text-anchor="middle" font-size="13" class="s">University of Málaga</text>
+  <text x="552.0" y="126" text-anchor="middle" font-size="13" class="s">RWTH Aachen</text>
+</g>
+<g class="c" style="animation-delay:0.36s">
+  <rect x="672.5" y="0.5" width="207.0" height="149" rx="12" fill="url(#card)" stroke="#30363D"/>
+  <rect x="684.0" y="0" width="184.0" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="776.0" y="44" text-anchor="middle" font-size="26">🌍</text>
+  <text x="776.0" y="82" text-anchor="middle" font-size="18" class="t">Málaga, Spain</text>
+  <text x="776.0" y="108" text-anchor="middle" font-size="13" class="s">Español · English</text>
+  <text x="776.0" y="126" text-anchor="middle" font-size="13" class="s">Deutsch</text>
+</g>
+</svg>

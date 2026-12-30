@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="296" viewBox="0 0 880 296" role="img" aria-label="What I care about">
+<title>What I care about</title>
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0D419D"/><stop offset="0.5" stop-color="#1F6FEB"/><stop offset="1" stop-color="#58A6FF"/>
+  </linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#161B22"/><stop offset="1" stop-color="#0D1117"/>
+  </linearGradient>
+</defs>
+<style>
+  text { font-family: -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Helvetica,Arial,sans-serif; }
+  .t { fill: #F0F6FC; font-weight: 700; }
+  .v { fill: #58A6FF; font-weight: 700; }
+  .s { fill: #8B949E; }
+  .chip { fill: #79C0FF; font-weight: 600; }
+  .c { opacity: 0; animation: in .6s ease-out forwards; }
+  @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+</style>
+<g class="c" style="animation-delay:0.00s">
+  <rect x="0.5" y="0.5" width="281.6666666666667" height="139" rx="12" fill="url(#card)" stroke="#30363D"/>
+  <rect x="12.0" y="0" width="258.6666666666667" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="141.33333333333334" y="42" text-anchor="middle" font-size="24">🚀</text>
+  <text x="141.33333333333334" y="78" text-anchor="middle" font-size="16" class="t">Fast, safe delivery</text>
+  <text x="141.33333333333334" y="103" text-anchor="middle" font-size="13" class="s">Repeatable pipelines that let</text>
+  <text x="141.33333333333334" y="121" text-anchor="middle" font-size="13" class="s">teams ship with confidence</text>
+</g>
+<g class="c" style="animation-delay:0.12s">
+  <rect x="299.1666666666667" y="0.5" width="281.6666666666667" height="139" rx="12" fill="url(#card)" stroke="#30363D"/>
+  <rect x="310.6666666666667" y="0" width="258.6666666666667" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="440.0" y="42" text-anchor="middle" font-size="24">🏗️</text>
+  <text x="440.0" y="78" text-anchor="middle" font-size="16" class="t">Scalable platforms</text>
+  <text x="440.0" y="103" text-anchor="middle" font-size="13" class="s">Cloud-native foundations that</text>
+  <text x="440.0" y="121" text-anchor="middle" font-size="13" class="s">are easy to run and evolve</text>
+</g>
+<g class="c" style="animation-delay:0.24s">
+  <rect x="597.8333333333334" y="0.5" width="281.6666666666667" height="139" rx="12" fill="url(#card)" stroke="#30363D"/>
+  <rect x="609.3333333333334" y="0" width="258.6666666666667" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="738.6666666666667" y="42" text-anchor="middle" font-size="24">⚙️</text>
+  <text x="738.6666666666667" y="78" text-anchor="middle" font-size="16" class="t">Automation &amp; DX</text>
+  <text x="738.6666666666667" y="103" text-anchor="middle" font-size="13" class="s">Removing toil so engineers</text>
+  <text x="738.6666666666667" y="121" text-anchor="middle" font-size="13" class="s">can focus on what matters</text>
+</g>
+<g class="c" style="animation-delay:0.36s">
+  <rect x="0.5" y="156.5" width="281.6666666666667" height="139" rx="12" fill="url(#card)" stroke="#30363D"/>
+  <rect x="12.0" y="156" width="258.6666666666667" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="141.33333333333334" y="198" text-anchor="middle" font-size="24">📈</text>
+  <text x="141.33333333333334" y="234" text-anchor="middle" font-size="16" class="t">Reliability</text>
+  <text x="141.33333333333334" y="259" text-anchor="middle" font-size="13" class="s">Observability and continuous</text>
+  <text x="141.33333333333334" y="277" text-anchor="middle" font-size="13" class="s">improvement by default</text>
+</g>
+<g class="c" style="animation-delay:0.48s">
+  <rect x="299.1666666666667" y="156.5" width="281.6666666666667" height="139" rx="12" fill="url(#card)" stroke="#30363D"/>
+  <rect x="310.6666666666667" y="156" width="258.6666666666667" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="440.0" y="198" text-anchor="middle" font-size="24">🤝</text>
+  <text x="440.0" y="234" text-anchor="middle" font-size="16" class="t">Growing people</text>
+  <text x="440.0" y="259" text-anchor="middle" font-size="13" class="s">Mentoring, sharing knowledge</text>
+  <text x="440.0" y="277" text-anchor="middle" font-size="13" class="s">and building strong teams</text>
+</g>
+<g class="c" style="animation-delay:0.60s">
+  <rect x="597.8333333333334" y="156.5" width="281.6666666666667" height="139" rx="12" fill="url(#card)" stroke="#30363D"/>
+  <rect x="609.3333333333334" y="156" width="258.6666666666667" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="738.6666666666667" y="198" text-anchor="middle" font-size="24">🧭</text>
+  <text x="738.6666666666667" y="234" text-anchor="middle" font-size="16" class="t">DevOps culture</text>
+  <text x="738.6666666666667" y="259" text-anchor="middle" font-size="13" class="s">Pragmatic practices bridging</text>
+  <text x="738.6666666666667" y="277" text-anchor="middle" font-size="13" class="s">development and operations</text>
+</g>
+</svg>
