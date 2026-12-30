@@ -20,20 +20,20 @@
 My background combines hands-on engineering with technical leadership:
 
 - ☸️ Designing and operating containerized platforms with **Kubernetes**, **Docker** and **AWS**
-- 🔁 Building delivery automation with **CI/CD**, **GitHub Actions**, **Jenkins** and **GitLab**
+- 🔁 Building delivery automation with **CI/CD**, **GitHub**, **GitHub Actions** and **Jenkins**
 - 🏗️ Promoting Infrastructure as Code, observability and pragmatic DevOps culture
 - 📡 Connecting software engineering with a strong foundation in **networking**, **LTE**, **VoIP** and wireless technologies
 
 ## 🛠️ Technology focus
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,githubactions,jenkins,gitlab,linux,python,go,java,bash&perline=6" alt="Technology stack" />
+  <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,github,githubactions,jenkins,linux,python,go,java,bash&perline=6" alt="Technology stack" />
 </p>
 
 <table align="center">
   <tr>
     <td align="center"><strong>☁️ Cloud & containers</strong><br />AWS · Kubernetes · Docker</td>
-    <td align="center"><strong>🔁 Automation & delivery</strong><br />CI/CD · GitHub Actions · Jenkins · GitLab</td>
+    <td align="center"><strong>🔁 Automation & delivery</strong><br />CI/CD · GitHub · GitHub Actions · Jenkins</td>
   </tr>
   <tr>
     <td align="center"><strong>💻 Engineering</strong><br />Go · Python · Bash · Java · PL/SQL</td>
@@ -52,8 +52,8 @@ My background combines hands-on engineering with technical leadership:
 ## 📊 GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ramondfdez&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Ramón's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramondfdez&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramondfdez&theme=tokyonight" alt="Ramón's GitHub profile summary" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramondfdez&theme=tokyonight" alt="Most used languages" />
 </div>
 
 <p align="center">
