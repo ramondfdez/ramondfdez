@@ -30,7 +30,7 @@ My background combines hands-on engineering with technical leadership:
   <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,github,githubactions,jenkins,linux,python,go,java,bash&perline=6" alt="Technology stack" />
 </p>
 
-<table align="center">
+<table align="center" width="100%">
   <tr>
     <td align="center"><strong>☁️ Cloud & containers</strong><br />AWS · Kubernetes · Docker</td>
     <td align="center"><strong>🔁 Automation & delivery</strong><br />CI/CD · GitHub · GitHub Actions · Jenkins</td>
@@ -52,13 +52,14 @@ My background combines hands-on engineering with technical leadership:
 ## 📊 GitHub activity
 
 <div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramondfdez&theme=tokyonight" alt="Ramón's GitHub profile summary" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramondfdez&theme=tokyonight" alt="Most used languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramondfdez&theme=tokyonight" alt="Ramón's GitHub profile summary" />
 </div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ramondfdez&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
+<div align="center">
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ramondfdez&theme=tokyonight" alt="GitHub statistics" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramondfdez&theme=tokyonight" alt="Most used languages" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ramondfdez&theme=tokyonight&utcOffset=1" alt="Productive time" />
+</div>
 
 ---
 
