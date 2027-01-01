@@ -5,9 +5,9 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+reliable+cloud+platforms;Automating+software+delivery;Growing+high-performing+engineering+teams" alt="Building reliable cloud platforms · Automating software delivery · Growing high-performing engineering teams" />
 
 <p>
-  <a href="https://ramondfdez.github.io/"><img src="https://img.shields.io/badge/Website-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://ramondfdez.github.io/"><img src="https://img.shields.io/badge/Website-0E9F8E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/ramond-fdez/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAzLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/ramondfdez?tab=followers"><img src="https://img.shields.io/github/followers/ramondfdez?style=for-the-badge&logo=github&label=Followers&color=1F6FEB&labelColor=0D1117" alt="GitHub followers" /></a>
+  <a href="https://github.com/ramondfdez?tab=followers"><img src="https://img.shields.io/github/followers/ramondfdez?style=for-the-badge&logo=github&label=Followers&color=30363D&labelColor=0D1117" alt="GitHub followers" /></a>
 </p>
 
 </div>
@@ -53,7 +53,7 @@ I’m a **Telecommunication Technologies Engineer** with **7+ years of experienc
 Interested in **Cloud, DevOps, platform engineering or technology leadership**? I’m always happy to talk.
 
 <a href="https://www.linkedin.com/in/ramond-fdez/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAzLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B&logoColor=white" alt="Connect on LinkedIn" /></a>
-<a href="https://ramondfdez.github.io/"><img src="https://img.shields.io/badge/Visit%20my%20website-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my website" /></a>
+<a href="https://ramondfdez.github.io/"><img src="https://img.shields.io/badge/Visit%20my%20website-0E9F8E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my website" /></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:1F6FEB,100:0D419D&height=110&section=footer" alt="" />
 
